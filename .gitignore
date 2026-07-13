@@ -1,0 +1,47 @@
+## Ignore Visual Studio temporary files, build results, and user settings
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# User-specific files (MonoDevelop/xbuild)
+*.userprefs
+
+# Mono auto generated files
+mono_crash.*
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio 2015/2017/2019/2022 cache directory
+.vs/
+
+# MSTest test Results
+[T]est[R]esult*/
+[B]uild[L]og.*
+
+# NUnit
+*.VisualState.xml
+TestResult.xml
+nunit-agent-confort.xml
+
+# Output of dotnet publish
+publish/
+
+# Rider
+.idea/
+*.sln.iml
